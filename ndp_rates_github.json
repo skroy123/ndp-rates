@@ -1,15 +1,16 @@
-﻿[
-  {"rate":"24% SC Rate","period":"1 Year","scheme":"Weekly","installments":46,"index":1.127,"daily":"0.0007362300","monthly":"0","per1000":25},
-  {"rate":"24% SC Rate","period":"1 Year","scheme":"Monthly","installments":11,"index":1.135,"daily":"0.0007500000","monthly":"0.0225","per1000":104},
-  {"rate":"24% SC Rate","period":"1.5 Year","scheme":"Monthly","installments":17,"index":1.198,"daily":"0.0007333333","monthly":"0.0220","per1000":72},
-  {"rate":"24% SC Rate","period":"1.5 Year","scheme":"Weekly","installments":66,"index":1.18,"daily":"0.0007422650","monthly":"0","per1000":18},
-  {"rate":"24% SC Rate","period":"2 Year","scheme":"Monthly","installments":23,"index":1.27,"daily":"0.0007500000","monthly":"0.0225","per1000":56},
-  {"rate":"24% SC Rate","period":"2 Year","scheme":"Weekly","installments":90,"index":1.262,"daily":"0.0008024524","monthly":"0","per1000":14},
-  {"rate":"18% SC (AGROSOR)","period":"1 Year","scheme":"Monthly","installments":11,"index":1.108,"daily":"0.0005999999","monthly":"0.0179999967","per1000":100},
-  {"rate":"18% SC (AGROSOR)","period":"1 Year","scheme":"Weekly","installments":46,"index":1.094,"daily":"0.0005449325","monthly":"0","per1000":24},
-  {"rate":"18% SC (AGROSOR)","period":"1.5 Year","scheme":"Weekly","installments":67,"index":1.13695,"daily":"0.0005567032","monthly":"0","per1000":17},
-  {"rate":"18% SC (AGROSOR)","period":"1.5 Year","scheme":"Monthly","installments":17,"index":1.152,"daily":"0.000563963","monthly":"0.0168888889","per1000":68},
-  {"rate":"16% SC Rate","period":"1 Year","scheme":"Monthly","installments":11,"index":1.09,"daily":"0.0005","monthly":"0.015","per1000":100},
-  {"rate":"16% SC Rate","period":"1.5 Year","scheme":"Monthly","installments":17,"index":1.125,"daily":"0.0004629625","monthly":"0.013888875","per1000":68},
-  {"rate":"16% SC Rate","period":"2 Year","scheme":"Monthly","installments":23,"index":1.172,"daily":"0.0004777778","monthly":"0.0143333333","per1000":52}
+[
+  {"Rate":"24% SC Rate","Period":"1 Year","Scheme":"Weekly","Installments":46,"Index":1.127,"Daily":"0.0007362300","Monthly":"0","Per1000":25,"Label":"24% SC Rate • 1 Year Weekly (46)"},
+  {"Rate":"24% SC Rate","Period":"1 Year","Scheme":"Monthly","Installments":11,"Index":1.135,"Daily":"0.0007500000","Monthly":"0.0225","Per1000":104,"Label":"24% SC Rate • 1 Year Monthly (11)"},
+  {"Rate":"24% SC Rate","Period":"1.5 Year","Scheme":"Monthly","Installments":17,"Index":1.198,"Daily":"0.0007333333","Monthly":"0.0220","Per1000":72,"Label":"24% SC Rate • 1.5 Year Monthly (17)"},
+  {"Rate":"24% SC Rate","Period":"1.5 Year","Scheme":"Weekly","Installments":66,"Index":1.18,"Daily":"0.0007422650","Monthly":"0","Per1000":18,"Label":"24% SC Rate • 1.5 Year Weekly (66)"},
+  {"Rate":"24% SC Rate","Period":"2 Year","Scheme":"Monthly","Installments":23,"Index":1.27,"Daily":"0.0007500000","Monthly":"0.0225","Per1000":56,"Label":"24% SC Rate • 2 Year Monthly (23)"},
+  {"Rate":"24% SC Rate","Period":"2 Year","Scheme":"Weekly","Installments":90,"Index":1.262,"Daily":"0.0008024524","Monthly":"0","Per1000":14,"Label":"24% SC Rate • 2 Year Weekly (90)"},
+  {"Rate":"18% SC (AGROSOR)","Period":"1 Year","Scheme":"Monthly","Installments":11,"Index":1.108,"Daily":"0.0005999999","Monthly":"0.0179999967","Per1000":100,"Label":"18% SC (AGROSOR) • 1 Year Monthly (11)"},
+  {"Rate":"18% SC (AGROSOR)","Period":"1 Year","Scheme":"Weekly","Installments":46,"Index":1.094,"Daily":"0.0005449325","Monthly":"0","Per1000":24,"Label":"18% SC (AGROSOR) • 1 Year Weekly (46)"},
+  {"Rate":"18% SC (AGROSOR)","Period":"1.5 Year","Scheme":"Weekly","Installments":67,"Index":1.13695,"Daily":"0.0005567032","Monthly":"0","Per1000":17,"Label":"18% SC (AGROSOR) • 1.5 Year Weekly (67)"},
+  {"Rate":"18% SC (AGROSOR)","Period":"1.5 Year","Scheme":"Monthly","Installments":17,"Index":1.152,"Daily":"0.000563963","Monthly":"0.0168888889","Per1000":68,"Label":"18% SC (AGROSOR) • 1.5 Year Monthly (17)"},
+  {"Rate":"16% SC Rate","Period":"1 Year","Scheme":"Monthly","Installments":11,"Index":1.09,"Daily":"0.0005","Monthly":"0.015","Per1000":100,"Label":"16% SC Rate • 1 Year Monthly (11)"},
+  {"Rate":"16% SC Rate","Period":"1.5 Year","Scheme":"Monthly","Installments":17,"Index":1.125,"Daily":"0.0004629625","Monthly":"0.013888875","Per1000":68,"Label":"16% SC Rate • 1.5 Year Monthly (17)"},
+  {"Rate":"16% SC Rate","Period":"2 Year","Scheme":"Monthly","Installments":23,"Index":1.172,"Daily":"0.0004777778","Monthly":"0.0143333333","Per1000":52,"Label":"16% SC Rate • 2 Year Monthly (23)"},
+  {"Rate":"17% SC Rate","Period":"1 Year","Scheme":"Weekly","Installments":46,"Index":1.127,"Daily":"0.0007362300","Monthly":"0","Per1000":25,"Label":"17% SC Rate • 1 Year Weekly (46)"}
 ]
